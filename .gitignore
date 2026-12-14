@@ -1,0 +1,8 @@
+node_modules/
+.nuxt/
+.output/
+.workflow-db/
+.env
+
+test-results/
+playwright-report/
